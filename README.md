@@ -3,7 +3,8 @@
 Formal Lean 4 verification and standalone Python reproducibility supplement for the paper:
 
 > **Counting unfriendly partitions of the seven-row grid**  
-> Jiarui Xu (Zhejiang University)
+> Jiarui Xu (Zhejiang University)  
+> Preprint: [HAL (hal-05903592)](https://hal.science/view/index/docid/5903592)
 
 This repository contains the Lean 4 formalization (`formal/`), exact rational generating-function coefficients (`recurrences.json`), and standalone Python verification scripts (`verify.py`, `crosscheck.py`, `grid_model.py`, `discover.py`) for OEIS [A183308](https://oeis.org/A183308) and smaller strip heights 3 through 6.
 
